@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHORD DETECTOR PRO by Joseph Tineo</title>
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="app">
+<header>
+  <img src="icon.png" alt="">
+  <div class="brand"><h1>CHORD DETECTOR <span>PRO</span></h1><p>by Joseph Tineo</p></div>
+  <div class="motto">Detecta · Analiza · Aprende</div>
+  <button class="round" id="btnSettings" title="Ajustes del detector">⚙</button>
+  <button class="round" id="btnAbout" title="Acerca de y limitaciones">i</button>
+</header>
+
+<section class="panel" id="info">
+  <h2>♫ Información</h2>
+  <dl>
+    <dt>Tonalidad</dt><dd id="iKey">—</dd>
+    <dt>Escala</dt><dd id="iScale">—</dd>
+    <dt>BPM</dt><dd><span id="iBpm">—</span><button class="mini" id="bpmHalf" title="Mitad del BPM">÷2</button><button class="mini" id="bpmDouble" title="Doble del BPM">×2</button></dd>
+    <dt>Compás</dt><dd id="iMeter">—</dd>
+    <dt>Confianza</dt><dd id="iConf">—</dd>
+  </dl>
+  <canvas id="spectrum" aria-label="Espectro en tiempo real"></canvas>
+</section>
+
+<section class="panel" id="wavePanel">
+  <div class="bar"><span id="title">Sin archivo</span>
+    <span><button class="mini" id="zoomOut" title="Alejar">−</button><button class="mini" id="zoomIn" title="Acercar">+</button>
+    <b id="clock">00:00 / 00:00</b></span></div>
+  <canvas id="wave" tabindex="0" aria-label="Forma de onda: clic para situarse, arrastrar para seleccionar"></canvas>
+  <input type="range" id="scroll" min="0" max="1000" value="0" title="Desplazamiento">
+  <input type="range" id="progress" min="0" max="1000" value="0" title="Posición de reproducción">
+</section>
+
+<section class="panel" id="linePanel">
+  <div class="bar"><h2>♫ Línea de Acordes</h2>
+    <span id="tools">
+      <button class="mini" id="edit" title="Cambiar acorde (doble clic)">Editar</button>
+      <button class="mini" id="split" title="Dividir en el cursor">Dividir</button>
+      <button class="mini" id="merge" title="Unir con el siguiente">Unir</button>
+      <button class="mini" id="add" title="Poner un acorde en la selección de la onda">Agregar</button>
+      <button class="mini" id="del" title="Eliminar segmento">Borrar</button>
+      <button class="mini" id="undo" title="Deshacer (Ctrl+Z)">↶</button>
+    </span></div>
+  <div id="timeline"></div>
+</section>
+
+<section class="panel" id="guitar">
+  <h2>Diagrama de Guitarra</h2>
+  <div id="guitarBox"></div>
+  <div class="bar"><button class="mini" id="vPrev">‹</button><span id="vInfo">—</span><button class="mini" id="vNext">›</button></div>
+</section>
+
+<section class="panel" id="piano">
+  <div class="bar"><h2>Diagrama de Piano</h2>
+    <span>Octava <select id="octave"><option>2</option><option>3</option><option selected>4</option><option>5</option></select>
+    <button class="mini" id="playChord">♪ Acorde</button></span></div>
+  <div id="keys"></div>
+  <div id="notes">—</div>
+</section>
+
+<section class="panel" id="analysis"><h2>Análisis Musical</h2><ul id="facts"><li>Cargue una canción para analizarla.</li></ul></section>
+<section class="panel" id="listPanel"><h2>Acordes Detectados</h2><ol id="list"></ol></section>
+
+<footer>
+  <button class="round big" id="play" title="Reproducir / Pausar (espacio)">▶</button>
+  <button class="round" id="stop" title="Detener">■</button>
+  <button class="round" id="restart" title="Reiniciar">⏮</button>
+  <button class="round" id="back" title="Retroceder 5 s">⏪</button>
+  <button class="round" id="fwd" title="Avanzar 5 s">⏩</button>
+  <button class="round" id="loop" title="Repetir (la selección o toda la canción)" aria-pressed="false">⟲</button>
+  <input type="range" id="volume" min="0" max="100" title="Volumen">
+  <div class="menu"><button class="pill" id="btnExport">Exportar ▾</button>
+    <div id="exportMenu" hidden><button data-f="txt">TXT</button><button data-f="pdf">PDF</button><button data-f="csv">CSV</button><button data-f="mid">MIDI</button><button data-f="musicxml">MusicXML</button><button data-f="json">JSON</button></div></div>
+  <div class="pill status"><i id="led"></i><span id="status">Analizador activo</span><button class="mini" id="cancel" hidden>Cancelar</button></div>
+  <button class="pill" id="btnSave">Guardar</button>
+  <button class="pill" id="btnLoad">Cargar</button>
+</footer>
+</div>
+<dialog id="dlg"></dialog>
+<audio id="audio" preload="auto"></audio>
+<script src="core.js"></script><script src="views.js"></script><script src="app.js"></script>
+</body></html>

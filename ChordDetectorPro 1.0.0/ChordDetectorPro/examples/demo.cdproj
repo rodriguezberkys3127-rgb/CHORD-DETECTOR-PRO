@@ -1,0 +1,280 @@
+{
+ "format": "chorddetectorpro-project",
+ "version": 1,
+ "audio": {
+  "path": "demo.wav",
+  "relative": "demo.wav"
+ },
+ "analysis": {
+  "title": "demo",
+  "analyzed_at": "2026-12-26T19:59:36",
+  "duration": 39.284,
+  "sensitivity": 50,
+  "tuning_cents": -1,
+  "bpm": 98.1,
+  "bpm_confidence": 0.87,
+  "beats": [
+   0.023,
+   0.604,
+   1.207,
+   1.811,
+   2.438,
+   3.042,
+   3.669,
+   4.272,
+   4.876,
+   5.503,
+   6.107,
+   6.711,
+   7.338,
+   7.941,
+   8.568,
+   9.172,
+   9.776,
+   10.403,
+   11.006,
+   11.61,
+   12.237,
+   12.841,
+   13.444,
+   14.071,
+   14.675,
+   15.302,
+   15.906,
+   16.509,
+   17.136,
+   17.74,
+   18.344,
+   18.971,
+   19.574,
+   20.178,
+   20.805,
+   21.409,
+   22.036,
+   22.639,
+   23.243,
+   23.87,
+   24.474,
+   25.078,
+   25.704,
+   26.308,
+   26.912,
+   27.539,
+   28.143,
+   28.77,
+   29.373,
+   29.977,
+   30.604,
+   31.208,
+   31.811,
+   32.438,
+   33.042,
+   33.669,
+   34.273,
+   34.876,
+   35.503,
+   36.107,
+   36.711,
+   37.338,
+   37.941,
+   38.545,
+   39.149
+  ],
+  "meter": "4/4",
+  "meter_confidence": 1.0,
+  "key": {
+   "tonic": 0,
+   "mode": "major",
+   "confidence": 1.0,
+   "name": "C Mayor",
+   "scale": "Mayor"
+  },
+  "segments": [
+   {
+    "root": 0,
+    "quality": "",
+    "bass": null,
+    "confidence": 1.0,
+    "start": 0.0,
+    "end": 2.461,
+    "manual": false,
+    "name": "C"
+   },
+   {
+    "root": 7,
+    "quality": "",
+    "bass": null,
+    "confidence": 0.98,
+    "start": 2.461,
+    "end": 4.876,
+    "manual": false,
+    "name": "G"
+   },
+   {
+    "root": 9,
+    "quality": "m",
+    "bass": null,
+    "confidence": 0.96,
+    "start": 4.876,
+    "end": 7.291,
+    "manual": false,
+    "name": "Am"
+   },
+   {
+    "root": 5,
+    "quality": "",
+    "bass": null,
+    "confidence": 1.0,
+    "start": 7.291,
+    "end": 9.799,
+    "manual": false,
+    "name": "F"
+   },
+   {
+    "root": 0,
+    "quality": "",
+    "bass": null,
+    "confidence": 1.0,
+    "start": 9.799,
+    "end": 12.214,
+    "manual": false,
+    "name": "C"
+   },
+   {
+    "root": 7,
+    "quality": "",
+    "bass": null,
+    "confidence": 0.97,
+    "start": 12.214,
+    "end": 14.721,
+    "manual": false,
+    "name": "G"
+   },
+   {
+    "root": 5,
+    "quality": "",
+    "bass": null,
+    "confidence": 1.0,
+    "start": 14.721,
+    "end": 17.136,
+    "manual": false,
+    "name": "F"
+   },
+   {
+    "root": 0,
+    "quality": "",
+    "bass": null,
+    "confidence": 1.0,
+    "start": 17.136,
+    "end": 22.059,
+    "manual": false,
+    "name": "C"
+   },
+   {
+    "root": 7,
+    "quality": "",
+    "bass": null,
+    "confidence": 0.98,
+    "start": 22.059,
+    "end": 24.474,
+    "manual": false,
+    "name": "G"
+   },
+   {
+    "root": 9,
+    "quality": "m",
+    "bass": null,
+    "confidence": 0.96,
+    "start": 24.474,
+    "end": 26.889,
+    "manual": false,
+    "name": "Am"
+   },
+   {
+    "root": 5,
+    "quality": "",
+    "bass": null,
+    "confidence": 1.0,
+    "start": 26.889,
+    "end": 29.396,
+    "manual": false,
+    "name": "F"
+   },
+   {
+    "root": 0,
+    "quality": "",
+    "bass": null,
+    "confidence": 1.0,
+    "start": 29.396,
+    "end": 31.811,
+    "manual": false,
+    "name": "C"
+   },
+   {
+    "root": 7,
+    "quality": "",
+    "bass": null,
+    "confidence": 0.99,
+    "start": 31.811,
+    "end": 34.226,
+    "manual": false,
+    "name": "G"
+   },
+   {
+    "root": 5,
+    "quality": "",
+    "bass": null,
+    "confidence": 0.98,
+    "start": 34.226,
+    "end": 36.734,
+    "manual": false,
+    "name": "F"
+   },
+   {
+    "root": 0,
+    "quality": "",
+    "bass": null,
+    "confidence": 1.0,
+    "start": 36.734,
+    "end": 39.284,
+    "manual": false,
+    "name": "C"
+   }
+  ],
+  "insights": {
+   "changes": 14,
+   "progressions": [
+    {
+     "chords": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F"
+     ],
+     "count": 2,
+     "times": [
+      0.0,
+      17.14
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "label": "A",
+     "start": 0.0,
+     "end": 39.28
+    }
+   ],
+   "style": {
+    "name": "Pop / Rock",
+    "confidence": "baja"
+   },
+   "confidence": 0.99
+  }
+ },
+ "position": 0.0,
+ "prefs": {}
+}
